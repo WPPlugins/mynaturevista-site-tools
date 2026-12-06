@@ -1,0 +1,27 @@
+/* The myNaturevista settings page. */
+.mynaturevista-wrap .mynaturevista-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	max-width: 880px;
+}
+.mynaturevista-wrap .mynaturevista-card h2 { margin-top: 0; }
+.mynaturevista-welcome ol { margin-left: 1.4em; }
+.mynaturevista-token { margin-top: 16px; }
+.mynaturevista-token summary { cursor: pointer; color: #2271b1; }
+.mynaturevista-meter {
+	height: 10px;
+	border-radius: 5px;
+	background: #e2e4e7;
+	overflow: hidden;
+	max-width: 420px;
+}
+.mynaturevista-meter span { display: block; height: 100%; background: #00a383; }
+.mynaturevista-meter span.is-warn { background: #dba617; }
+.mynaturevista-meter span.is-over { background: #d63638; }
+.mynaturevista-widgets { margin: 12px 0 16px; }
+.mynaturevista-widgets input.code { width: 100%; max-width: 260px; }
+.mynaturevista-add { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mynaturevista-disconnect { max-width: 880px; }

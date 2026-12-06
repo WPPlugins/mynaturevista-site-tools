@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mynaturevista/widget",
+	"title": "myNaturevista Widget",
+	"category": "widgets",
+	"icon": "screenoptions",
+	"description": "Show one of the widgets of your myNaturevista account.",
+	"keywords": [ "widget", "embed", "mynaturevista" ],
+	"textdomain": "mynaturevista-site-tools",
+	"attributes": {
+		"instanceId": { "type": "number", "default": 0 },
+		"height": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js"
+}
